@@ -19,7 +19,7 @@ group: news
 
         <tr>
         <td> <span class="label success">10/20/26</span></td>
-        <td> I am honored to be selected as one of the IEEE/ACM International Conference on Automated Software Engineering <a href="./doc/Pooyan_Jamshidi_ASE26_Distinguished_Reviewer.pdf">distinguished reviewers</a>. Thank you, ASE'26! 
+        <td> I am honored to be selected as one of the IEEE/ACM International Conference on Automated Software Engineering <a href="./resources/docs/Pooyan_Jamshidi_ASE26_Distinguished_Reviewer.pdf">distinguished reviewers</a>. Thank you, ASE'26! 
         </td>
     </tr>
 
