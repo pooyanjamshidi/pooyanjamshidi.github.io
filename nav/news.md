@@ -12,6 +12,18 @@ group: news
 <tbody>
     
     <tr>
+        <td> <span class="label success">11/25/25</span></td>
+        <td> I am honored to be selected as one of the ACM Symposium on Cloud Computing 2026's <a href="https://acmsocc.org/2026/awards.html">distinguished reviewers</a>. Thank you, SoCC'26! 
+        </td>
+    </tr>
+
+        <tr>
+        <td> <span class="label success">10/20/26</span></td>
+        <td> I am honored to be selected as one of the IEEE/ACM International Conference on Automated Software Engineering <a href="./doc/Pooyan_Jamshidi_ASE26_Distinguished_Reviewer.pdf">distinguished reviewers</a>. Thank you, ASE'26! 
+        </td>
+    </tr>
+
+    <tr>
     <td><span class="label success">10/10/26</span></td>
     <td>
         I am honored to serve as a Track Co-Chair for the <strong>Systems for AI/ML and Distributed Intelligence</strong> track at
@@ -19,7 +31,8 @@ group: news
         Please consider submitting your work to the conference.
     </td>
     </tr>
-
+    
+    <tr>
     <td><span class="label success">07/01/26</span></td>
     <td>
         I am serving as PC Co-Chair of ICPE ’27 in Gothenburg, alongside Valeria Cardellini.
